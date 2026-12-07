@@ -2,24 +2,24 @@
 
 JhsBrief 배포 파일을 내려받는 곳입니다.
 
-> 정식 버전이 아닌 **시험 배포 버전(0.0.15)** 입니다.
+> 정식 버전이 아닌 **시험 배포 버전(0.0.16)** 입니다.
 
 ## 최신 버전
 
-### v0.0.15 (Windows x64)
+### v0.0.16 (Windows x64)
 
 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
 
-**바로 다운로드 링크 (zip, 약 333MB)**
+**바로 다운로드 링크 (zip, 약 341MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.15/JhsBrief-0.0.15-win-x64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.16/JhsBrief-0.0.16-win-x64.zip
 ```
 
 **릴리스 페이지 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.15
+https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.16
 ```
 
 설치와 실행 방법은 zip을 푼 폴더의 `사용안내.txt`를 보세요. 짧은 경로(예: `C:\JhsBrief`)에 풀고, OneDrive 폴더는 피하세요.
@@ -30,6 +30,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.15
 
 | 버전 | 배포일 | 다운로드 링크 |
 |---|---|---|
+| v0.0.15 | 2026-12-05 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.15/JhsBrief-0.0.15-win-x64.zip` |
 | v0.0.14 | 2026-12-04 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.14/JhsBrief-0.0.14-win-x64.zip` |
 | v0.0.13 | 2026-12-04 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.13/JhsBrief-0.0.13-win-x64.zip` |
 | v0.0.12 | 2026-12-03 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.12/JhsBrief-0.0.12-win-x64.zip` |
