@@ -2,18 +2,18 @@
 
 JhsBrief 배포 파일을 내려받는 곳입니다.
 
-> 정식 버전이 아닌 **시험 배포 버전(0.0.17)** 입니다.
+> 정식 버전이 아닌 **시험 배포 버전(0.0.18)** 입니다.
 
 ## 최신 버전
 
-### v0.0.17
+### v0.0.18
 
-이번 버전부터 Windows용과 Mac용을 함께 올립니다. 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
+Windows용과 Mac용을 함께 올립니다. 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
 
 **릴리스 페이지 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.17
+https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.18
 ```
 
 #### Windows (x64)
@@ -21,7 +21,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.17
 **바로 다운로드 링크 (zip, 약 342MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.17/JhsBrief-0.0.17-win-x64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.18/JhsBrief-0.0.18-win-x64.zip
 ```
 
 설치와 실행 방법은 zip을 푼 폴더의 `사용안내.txt`를 보세요. 짧은 경로(예: `C:\JhsBrief`)에 풀고, OneDrive 폴더는 피하세요.
@@ -33,7 +33,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.17/JhsBrief-
 **바로 다운로드 링크 (zip, 약 304MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.17/JhsBrief-0.0.17-mac-arm64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.18/JhsBrief-0.0.18-mac-arm64.zip
 ```
 
 zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합니다. Intel 맥은 지원하지 않습니다. 처음 열 때 한 번 "시스템 설정 > 개인정보 보호 및 보안"에서 [그래도 열기]를 눌러야 합니다. 자세한 방법은 zip 안의 `사용안내.txt`를 보세요.
@@ -44,6 +44,7 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 
 | 버전 | 배포일 | 다운로드 링크 |
 |---|---|---|
+| v0.0.17 | 2026-12-12 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.17/JhsBrief-0.0.17-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.17/JhsBrief-0.0.17-mac-arm64.zip` |
 | v0.0.16 | 2026-12-07 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.16/JhsBrief-0.0.16-win-x64.zip` |
 | v0.0.15 | 2026-12-05 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.15/JhsBrief-0.0.15-win-x64.zip` |
 | v0.0.14 | 2026-12-04 | `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.14/JhsBrief-0.0.14-win-x64.zip` |
