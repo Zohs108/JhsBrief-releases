@@ -50,6 +50,22 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-intro-video.mp4
 ```
 
+## 샘플 데이터
+
+소개 영상의 창고 입고·출고 예시를 직접 따라 해 볼 수 있는 샘플 묶음입니다(zip 약 0.4MB, 풀면 약 4MB). 모든 값은 가상 데이터입니다.
+
+- `worklog_sample.duckdb`: 샘플 데이터베이스(DuckDB 파일, 암호 없음). 2026년 1년 치 입고·출고 기록. "데이터 관리 > 외부 DB 연결"에서 DB 종류 **DuckDB 파일**로 연결합니다.
+- `forms/`: 하차·입고(검수)·적치·출고 작업일지 엑셀 양식 4개. "양식 > 양식 등록"에서 올리면 입력 칸을 자동으로 찾습니다.
+- `README.md`: 따라 하기 순서와 표 설명
+
+압축은 프로그램 데이터 폴더 밖에 풀어 주세요(그 안의 파일은 연결할 수 없습니다).
+
+**바로 다운로드 링크 (zip)**
+
+```
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-sample-data.zip
+```
+
 ## 이전 버전
 
 | 버전 | 배포일 | 다운로드 링크 |
