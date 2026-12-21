@@ -2,18 +2,18 @@
 
 JhsBrief 배포 파일을 내려받는 곳입니다.
 
-> 정식 버전이 아닌 **시험 배포 버전(0.0.23)** 입니다.
+> 정식 버전이 아닌 **시험 배포 버전(0.0.24)** 입니다.
 
 ## 최신 버전
 
-### v0.0.23
+### v0.0.24
 
 Windows용과 Mac용을 함께 올립니다. 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
 
 **릴리스 페이지 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.23
+https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.24
 ```
 
 #### Windows (x64)
@@ -21,7 +21,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.23
 **바로 다운로드 링크 (zip, 약 345MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-0.0.23-win-x64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.24/JhsBrief-0.0.24-win-x64.zip
 ```
 
 설치와 실행 방법은 zip을 푼 폴더의 `사용안내.txt`를 보세요. 짧은 경로(예: `C:\JhsBrief`)에 풀고, OneDrive 폴더는 피하세요.
@@ -33,7 +33,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-
 **바로 다운로드 링크 (zip, 약 307MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-0.0.23-mac-arm64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.24/JhsBrief-0.0.24-mac-arm64.zip
 ```
 
 zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합니다. Intel 맥은 지원하지 않습니다. 처음 열 때 한 번 "시스템 설정 > 개인정보 보호 및 보안"에서 [그래도 열기]를 눌러야 합니다. 자세한 방법은 zip 안의 `사용안내.txt`를 보세요.
@@ -42,7 +42,7 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 
 ## 소개 영상
 
-프로세스 작성, 양식으로 데이터 입력, 리포트로 데이터 조회를 Claude와 함께 쉽게 하는 모습을 보여 주는 약 3분 소개 영상입니다(1920×1080, 한국어 음성·자막, 약 54MB). 프로그램 설치와 상관없이 따로 받아 볼 수 있습니다. 창고 입고·출고 업무를 예시로, Claude에게 요청한 내용과 실제 화면을 보여 줍니다. 화면의 데이터는 모두 가상 샘플입니다.
+프로세스 작성, 양식으로 데이터 입력, 리포트로 데이터 조회를 Claude와 함께 쉽게 하는 모습을 보여 주는 약 3분 소개 영상입니다(1920×1080, 한국어 음성·자막, 약 54MB). 프로그램 설치와 상관없이 따로 받아 볼 수 있습니다. 영상과 샘플 데이터는 v0.0.23 릴리스에 올라가 있습니다. 창고 입고·출고 업무를 예시로, Claude에게 요청한 내용과 실제 화면을 보여 줍니다. 화면의 데이터는 모두 가상 샘플입니다.
 
 **바로 다운로드 링크 (mp4)**
 
@@ -70,6 +70,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-
 
 | 버전 | 배포일 | 다운로드 링크 |
 |---|---|---|
+| v0.0.23 | 2026-12-20 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-0.0.23-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-0.0.23-mac-arm64.zip` |
 | v0.0.22 | 2026-12-16 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.22/JhsBrief-0.0.22-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.22/JhsBrief-0.0.22-mac-arm64.zip` |
 | v0.0.21 | 2026-12-16 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.21/JhsBrief-0.0.21-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.21/JhsBrief-0.0.21-mac-arm64.zip` |
 | v0.0.20 | 2026-12-13 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.20/JhsBrief-0.0.20-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.20/JhsBrief-0.0.20-mac-arm64.zip` |
