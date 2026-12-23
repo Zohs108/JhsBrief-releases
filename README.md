@@ -95,18 +95,25 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-
 
 ## 샘플 데이터
 
-소개 영상의 창고 입고·출고 예시를 직접 따라 해 볼 수 있는 샘플 묶음입니다(zip 약 0.4MB, 풀면 약 4MB). 모든 값은 가상 데이터입니다.
+영상의 예시를 직접 따라 해 볼 수 있는 샘플 묶음입니다(zip 약 0.6MB, 풀면 약 4.4MB). 모든 값은 가상 데이터입니다. 자세한 순서는 묶음 안 `README.md`에 있습니다.
+
+**업무팩 따라 하기 (`business_pack/`, 프로그램 0.0.26 이상)** — 업무팩 영상의 자전거 조립 공장(새봄자전거) 예시
+
+- `import/`: 데이터 가져오기용 엑셀 10개(품목 분류·품목·거래처·창고·위치·불량 사유·BOM·기초 재고·입고 이력·출고 이력·생산 실적 이력). 업무팩 5개를 설치한 뒤 "데이터 관리 > 데이터 가져오기"에서 번호 순서대로 올립니다.
+- `legacy/`: 이전 시스템 엑셀 원본(기준정보, 2026-12-22 현재 재고, 2026년 입고·출고·생산 이력). 참고용입니다.
+- `forms/inspection_incoming.xlsx`: 수입 검사 작업일지 엑셀 양식(새 프로세스 만들기 예시).
+
+**외부 DB·작업일지 따라 하기** — 소개 영상의 창고 입고·출고 예시
 
 - `worklog_sample.duckdb`: 샘플 데이터베이스(DuckDB 파일, 암호 없음). 2026년 1년 치 입고·출고 기록. "데이터 관리 > 외부 DB 연결"에서 DB 종류 **DuckDB 파일**로 연결합니다.
 - `forms/`: 하차·입고(검수)·적치·출고 작업일지 엑셀 양식 4개. "양식 > 양식 등록"에서 올리면 입력 칸을 자동으로 찾습니다.
-- `README.md`: 따라 하기 순서와 표 설명
 
 압축은 프로그램 데이터 폴더 밖에 풀어 주세요(그 안의 파일은 연결할 수 없습니다).
 
 **바로 다운로드 링크 (zip)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-sample-data.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.26/JhsBrief-sample-data.zip
 ```
 
 ## 이전 버전
