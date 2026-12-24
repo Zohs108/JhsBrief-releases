@@ -2,18 +2,18 @@
 
 JhsBrief 배포 파일을 내려받는 곳입니다.
 
-> 정식 버전이 아닌 **시험 배포 버전(0.0.27)** 입니다.
+> 정식 버전이 아닌 **시험 배포 버전(0.0.28)** 입니다.
 
 ## 최신 버전
 
-### v0.0.27
+### v0.0.28
 
 Windows용과 Mac용을 함께 올립니다. 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
 
 **릴리스 페이지 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.27
+https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.28
 ```
 
 #### Windows (x64)
@@ -21,7 +21,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.27
 **바로 다운로드 링크 (zip, 약 345MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-0.0.27-win-x64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/JhsBrief-0.0.28-win-x64.zip
 ```
 
 설치와 실행 방법은 zip을 푼 폴더의 `사용안내.txt`를 보세요. 짧은 경로(예: `C:\JhsBrief`)에 풀고, OneDrive 폴더는 피하세요.
@@ -33,14 +33,14 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-
 **바로 다운로드 링크 (zip, 약 307MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-0.0.27-mac-arm64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/JhsBrief-0.0.28-mac-arm64.zip
 ```
 
 zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합니다. Intel 맥은 지원하지 않습니다. 처음 열 때 한 번 "시스템 설정 > 개인정보 보호 및 보안"에서 [그래도 열기]를 눌러야 합니다. 자세한 방법은 zip 안의 `사용안내.txt`를 보세요.
 
 업데이트할 때는 프로그램을 끈 뒤 응용 프로그램 폴더의 `JhsBrief.app`을 새것으로 바꾸세요. 홈 폴더의 `JhsBrief` 폴더(데이터)는 그대로 둡니다.
 
-## 업무팩 (시험용, v0.0.27 릴리스에 함께 올림)
+## 업무팩 (시험용, v0.0.28 릴리스에 함께 올림)
 
 기준정보·재고·물류·제조 업무를 더하는 업무팩 5개입니다. 프로그램 0.0.26 이상이 필요합니다. 팩을 설치하면 양식·리포트·데이터셋·업무 흐름 지도(프로세스)가 함께 만들어집니다.
 
@@ -56,31 +56,31 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 
 **설치·업그레이드 방법** (관리자, 프로그램을 설치한 PC에서)
 
-1. 프로그램을 0.0.27로 업데이트합니다(0.0.26 이상이면 설치할 수 있습니다).
+1. 프로그램을 0.0.28로 업데이트합니다(0.0.26 이상이면 설치할 수 있습니다).
 2. [설정] > 기능에서 **업무팩**을 켭니다.
-3. 아래 링크로 필요한 `.jbpack`을 받습니다(각 `.sha256`으로 파일이 온전한지 확인할 수 있습니다).
-4. [시스템] > **업무팩 관리** > [업무팩 올리기]에서 한 번에(또는 위 표 순서대로) 올립니다. 검사 결과를 보고, "서명 없는 업무팩…확인했습니다"를 체크한 뒤 [설치]를 누릅니다. 이미 설치한 팩은 같은 방법으로 올리면 새 판으로 바뀝니다.
+3. **0.0.28부터**: [시스템] > **업무팩 관리** > [릴리스에서 설치] > [목록 불러오기]에서 필요한 팩을 고르고 [받아서 검사]를 누릅니다(기대는 팩은 함께 받습니다). 검사 결과를 보고 "서명 없는 업무팩…확인했습니다"를 체크한 뒤 [설치]를 누릅니다.
+4. 또는 아래 링크로 `.jbpack`을 받아(각 `.sha256`으로 확인 가능) [업무팩 올리기]에서 한 번에(또는 위 표 순서대로) 올립니다. 이미 설치한 팩은 같은 방법으로 올리면 새 판으로 바뀝니다.
 5. 위 띠의 [지금 다시 시작]으로 프로그램을 다시 시작하면 메뉴에 기준정보·재고·물류·제조가 생깁니다.
-6. 팩이 만든 업무 흐름 지도(프로세스)는 초안입니다. [프로세스 관리]에서 [게시]하면 해당 업무 메뉴에 보입니다.
+6. 팩이 만든 업무 흐름 지도(프로세스)는 0.0.28부터 설치할 때 바로 게시되어 해당 업무 메뉴에 보입니다(필요 없으면 [프로세스 관리]에서 [게시 내리기]).
 7. 초기 데이터(품목·거래처·기초 재고·이전 시스템 이력 등)는 [데이터 관리] > **데이터 가져오기**에서 엑셀 양식을 내려받아 채워 올립니다.
 8. PDA·태블릿 같은 현장 기기는 사내망 공유를 켠 뒤 브라우저에서 `http://<이 PC 주소>:<포트>/#/f`를 열고 같은 계정으로 로그인합니다.
 
 **바로 다운로드 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/common-item-1.1.10.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/common-item-1.1.10.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/common-partner-1.1.4.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/common-partner-1.1.4.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/common-stock-1.2.6.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/common-stock-1.2.6.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/logistics-1.1.5.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/logistics-1.1.5.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/manufacturing-1.1.5.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/manufacturing-1.1.5.jbpack
 ```
 
 ## 소개 영상
@@ -117,13 +117,14 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-
 **바로 다운로드 링크 (zip)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-sample-data.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.28/JhsBrief-sample-data.zip
 ```
 
 ## 이전 버전
 
 | 버전 | 배포일 | 다운로드 링크 |
 |---|---|---|
+| v0.0.27 | 2026-12-24 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-0.0.27-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.27/JhsBrief-0.0.27-mac-arm64.zip` |
 | v0.0.26 | 2026-12-24 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.26/JhsBrief-0.0.26-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.26/JhsBrief-0.0.26-mac-arm64.zip` |
 | v0.0.25 | 2026-12-23 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.25/JhsBrief-0.0.25-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.25/JhsBrief-0.0.25-mac-arm64.zip` |
 | v0.0.24 | 2026-12-21 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.24/JhsBrief-0.0.24-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.24/JhsBrief-0.0.24-mac-arm64.zip` |
