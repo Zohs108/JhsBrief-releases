@@ -53,7 +53,7 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 | `base-info-1.0.0.jbpack` | 기준 정보(공통코드, 채번, 거래처, 품목) | - |
 | `stock-1.0.0.jbpack` | 재고(창고·위치, 재고 입출고·이동, 재고 조정, 재고 실사, 물류LOT) | 기준 정보 |
 | `logistics-2.0.0.jbpack` | 물류(입고, 내부 출고, 외부 출고, 반품) | 기준 정보, 재고 |
-| `food-production-2.0.0.jbpack` | 식품 생산(주문서·주간 계획·일일 작업지시, 공정별 작업일지, LOT 추적) | 기준 정보, 재고 |
+| `food-production-2.0.1.jbpack` | 식품 생산(주문서·주간 계획·일일 작업지시, 공정별 작업일지, LOT 추적) | 기준 정보, 재고 |
 
 물류와 식품 생산은 하나만 써도 되고, 함께 설치하면 주문 → 생산 → 입고 → 출하가 저절로 이어집니다.
 
@@ -78,7 +78,7 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/stock-1.0
 https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/logistics-2.0.0.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/food-production-2.0.0.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/food-production-2.0.1.jbpack
 ```
 
 ## 소개 영상
