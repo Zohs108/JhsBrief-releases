@@ -50,8 +50,8 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 
 | 파일 | 내용 | 필요한 것 |
 |---|---|---|
-| `base-info-1.1.1.jbpack` | 기준 정보(공통코드, 채번 규칙과 조회, 거래처, 품목) | - |
-| `stock-1.0.0.jbpack` | 재고(창고·위치, 재고 입출고·이동, 재고 조정, 재고 실사, 물류LOT) | 기준 정보 |
+| `base-info-1.1.2.jbpack` | 기준 정보(공통코드, 채번 규칙과 조회, 거래처, 품목) | - |
+| `stock-1.0.1.jbpack` | 재고(창고·위치, 재고 입출고·이동, 재고 조정, 재고 실사, 물류LOT) | 기준 정보 |
 | `logistics-2.1.0.jbpack` | 물류(입고, 내부 출고, 외부 출고, 반품) | 기준 정보, 재고 |
 | `food-production-2.1.0.jbpack` | 식품 생산(주문서·주간 계획·일일 작업지시, 공정별 작업일지, LOT 추적) | 기준 정보, 재고 |
 
@@ -69,10 +69,10 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 **바로 다운로드 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/base-info-1.1.1.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/base-info-1.1.2.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/stock-1.0.0.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/stock-1.0.1.jbpack
 ```
 ```
 https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/logistics-2.1.0.jbpack
