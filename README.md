@@ -2,18 +2,18 @@
 
 JhsBrief 배포 파일을 내려받는 곳입니다.
 
-> 정식 버전이 아닌 **시험 배포 버전(0.0.33)** 입니다.
+> 정식 버전이 아닌 **시험 배포 버전(0.0.34)** 입니다.
 
 ## 최신 버전
 
-### v0.0.33
+### v0.0.34
 
 Windows용과 Mac용을 함께 올립니다. 링크 오른쪽 위의 복사 버튼을 눌러 주소를 복사해서 브라우저 주소창에 붙여 넣으면 바로 다운로드됩니다.
 
 **릴리스 페이지 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.33
+https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.34
 ```
 
 #### Windows (x64)
@@ -21,26 +21,26 @@ https://github.com/Zohs108/JhsBrief-releases/releases/tag/v0.0.33
 **바로 다운로드 링크 (zip, 약 345MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/JhsBrief-0.0.33-win-x64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/JhsBrief-0.0.34-win-x64.zip
 ```
 
 설치와 실행 방법은 zip을 푼 폴더의 `사용안내.txt`를 보세요. 짧은 경로(예: `C:\JhsBrief`)에 풀고, OneDrive 폴더는 피하세요.
 
-업데이트할 때는 프로그램을 끈 뒤 `app` 폴더, `JhsBrief.exe`, `사용안내.txt`를 교체하세요. `data`와 `workspace`는 그대로 둡니다.
+0.0.34부터는 [설정 > 프로그램 정보 > 새 버전 확인]에서 업데이트할 수 있습니다. 직접 바꿀 때는 프로그램을 끈 뒤 `app` 폴더, `JhsBrief.exe`, `사용안내.txt`를 교체하세요. `data`와 `workspace`는 그대로 둡니다.
 
 #### Mac (Apple 실리콘, M 시리즈)
 
 **바로 다운로드 링크 (zip, 약 307MB)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/JhsBrief-0.0.33-mac-arm64.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/JhsBrief-0.0.34-mac-arm64.zip
 ```
 
 zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합니다. Intel 맥은 지원하지 않습니다. 처음 열 때 한 번 "시스템 설정 > 개인정보 보호 및 보안"에서 [그래도 열기]를 눌러야 합니다. 자세한 방법은 zip 안의 `사용안내.txt`를 보세요.
 
-업데이트할 때는 프로그램을 끈 뒤 응용 프로그램 폴더의 `JhsBrief.app`을 새것으로 바꾸세요. 홈 폴더의 `JhsBrief` 폴더(데이터)는 그대로 둡니다.
+0.0.34부터는 [설정 > 프로그램 정보 > 새 버전 확인]에서 업데이트할 수 있습니다. 직접 바꿀 때는 프로그램을 끈 뒤 응용 프로그램 폴더의 `JhsBrief.app`을 새것으로 바꾸세요. 홈 폴더의 `JhsBrief` 폴더(데이터)는 그대로 둡니다.
 
-## 업무팩 (시험용, v0.0.33 릴리스에 함께 올림)
+## 업무팩 (시험용, v0.0.34 릴리스에 함께 올림)
 
 기준 정보·재고·물류·식품 생산 업무팩 4개입니다. **프로그램 0.0.33 이상이 필요합니다**(먼저 프로그램을 업데이트하세요). 팩을 설치하면 양식·리포트·데이터셋·업무 흐름 지도(프로세스)와 메뉴가 함께 만들어집니다.
 
@@ -59,7 +59,7 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 
 **설치 방법** (관리자, 프로그램을 설치한 PC에서)
 
-1. 프로그램을 0.0.33으로 업데이트합니다.
+1. 프로그램을 0.0.34로 업데이트합니다.
 2. [설정] > 기능에서 **업무팩**을 켭니다.
 3. [시스템] > **업무팩 관리** > [릴리스에서 설치] > [목록 불러오기]에서 필요한 팩을 고르고 [받아서 검사]를 누릅니다(필요한 팩은 함께 받습니다). 검사 결과를 보고 "서명 없는 업무팩…확인했습니다"를 체크한 뒤 [설치]를 누릅니다.
 4. 또는 아래 링크로 `.jbpack`을 받아(각 `.sha256`으로 확인 가능) [업무팩 올리기]에서 위 표 순서대로 올립니다.
@@ -69,16 +69,16 @@ zip을 풀고 `JhsBrief.app`을 "응용 프로그램" 폴더로 옮겨 실행합
 **바로 다운로드 링크**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/base-info-1.1.1.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/base-info-1.1.1.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/stock-1.0.0.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/stock-1.0.0.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/logistics-2.1.0.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/logistics-2.1.0.jbpack
 ```
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/food-production-2.1.0.jbpack
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/food-production-2.1.0.jbpack
 ```
 
 ## 소개 영상
@@ -114,13 +114,14 @@ https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.23/JhsBrief-
 **바로 다운로드 링크 (zip)**
 
 ```
-https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/JhsBrief-sample-data.zip
+https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.34/JhsBrief-sample-data.zip
 ```
 
 ## 이전 버전
 
 | 버전 | 배포일 | 다운로드 링크 |
 |---|---|---|
+| v0.0.33 | 2026-12-28 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/JhsBrief-0.0.33-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.33/JhsBrief-0.0.33-mac-arm64.zip` |
 | v0.0.32 | 2026-12-26 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/JhsBrief-0.0.32-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.32/JhsBrief-0.0.32-mac-arm64.zip` |
 | v0.0.31 | 2026-12-25 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.31/JhsBrief-0.0.31-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.31/JhsBrief-0.0.31-mac-arm64.zip` |
 | v0.0.30 | 2026-12-24 | Windows: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.30/JhsBrief-0.0.30-win-x64.zip`<br>Mac: `https://github.com/Zohs108/JhsBrief-releases/releases/download/v0.0.30/JhsBrief-0.0.30-mac-arm64.zip` |
